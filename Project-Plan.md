@@ -1,6 +1,6 @@
 The project is at ideation phase.
 
-Idea
+## Idea
 
 ### core module
 * api
