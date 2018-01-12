@@ -22,7 +22,11 @@ Use cmake / bazel /conda / guix
 
 ## Tensor handling
 
-## Binding tensor to cuDNN
+### CPU
+Binding tensor to NNPACK
+
+### GPU
+Binding tensor to cuDNN
 
 ## Algorithms
 
