@@ -26,6 +26,8 @@ Use cmake / bazel /conda / guix
 
 ## Algorithms
 
+### Module 1: Neural Networks
+
 (Following http://cs231n.github.io/)
 * Image Classification: Data-driven Approach, k-Nearest Neighbor, train/val/test splits
 L1/L2 distances, hyperparameter search, cross-validation
@@ -43,3 +45,10 @@ preprocessing, weight initialization, batch normalization, regularization (L2/dr
 gradient checks, sanity checks, babysitting the learning process, momentum (+nesterov), second-order methods, Adagrad/RMSprop, hyperparameter optimization, model ensembles
 * Putting it together: Minimal Neural Network Case Study
 minimal 2D toy data example
+
+### Module 2: Convolutional Neural Networks
+* Convolutional Neural Networks: Architectures, Convolution / Pooling Layers
+layers, spatial arrangement, layer patterns, layer sizing patterns, AlexNet/ZFNet/VGGNet case studies, computational considerations
+* Understanding and Visualizing Convolutional Neural Networks
+tSNE embeddings, deconvnets, data gradients, fooling ConvNets, human comparisons
+* Transfer Learning and Fine-tuning Convolutional Neural Networks
